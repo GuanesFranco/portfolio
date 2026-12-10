@@ -3,22 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Franco Guanes | Analista Funcional &amp; Desarrollador Backend</title>
-  <meta name="description" content="Portfolio de Franco Guanes, Analista Funcional y Desarrollador Backend. Microservicios Java / Spring Boot y .NET, integraciones de pago (3D Secure) y sector fintech." />
+  <title>Franco Guanes | Backend, Análisis Funcional &amp; AI Engineering</title>
+  <meta name="description" content="Portfolio de Franco Guanes. Desarrollo Backend (Java / .NET / Python), Análisis Funcional, automatización y AI Engineering. Microservicios, integraciones 3D Secure y agentes con MCP." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Franco Guanes | Analista Funcional & Desarrollador Backend" />
-  <meta property="og:description" content="Microservicios Java / Spring Boot y .NET, integraciones de pago (3D Secure) y experiencia fintech en Reba Compañía Financiera." />
+  <meta property="og:title" content="Franco Guanes | Backend, Análisis Funcional &amp; AI Engineering" />
+  <meta property="og:description" content="Desarrollo Backend (Java / .NET / Python), Análisis Funcional, AI Engineering y automatización. Microservicios, 3D Secure, MCP y experiencia fintech en Reba." />
   <meta property="og:url" content="https://guanesfranco.github.io/portfolio/" />
   <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Ir al contenido principal</a>
+
   <!-- NAVBAR -->
   <header class="navbar">
     <div class="container navbar-inner">
-      <a href="#home" class="logo">FG<span>.</span></a>
-      <nav class="nav-links">
+      <a href="#home" class="logo" aria-label="Franco Guanes — Inicio">FG<span>.</span></a>
+      <nav class="nav-links" id="primaryNav" aria-label="Navegación principal">
         <a href="#about">Sobre mí</a>
         <a href="#experience">Experiencia</a>
         <a href="#projects">Proyectos</a>
@@ -29,7 +34,7 @@
       </nav>
       <div class="nav-icons">
         <a href="https://github.com/GuanesFranco" target="_blank" rel="noopener noreferrer" aria-label="Ver perfil de GitHub" class="icon-link">
-          <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
+          <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true">
             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
             0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
             -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07
@@ -39,7 +44,7 @@
           </svg>
         </a>
         <a href="https://wa.me/5491156613138" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp" class="icon-link">
-          <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
+          <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true">
             <path d="M13.6 2.33A7.85 7.85 0 0 0 8.02 0C3.65 0 .09 3.56.09 7.94c0 1.4.37 2.76 1.06 3.96L0 16l4.2-1.1a7.9
             7.9 0 0 0 3.8.97h.02c4.36 0 7.93-3.56 7.93-7.94 0-2.12-.83-4.11-2.35-5.6zM8.02 14.5a6.5 6.5 0 0 1-3.32-.91
             l-.24-.14-2.47.65.66-2.42-.16-.25a6.5 6.5 0 0 1-1-3.49c0-3.6 2.94-6.53 6.55-6.53a6.5 6.5 0 0 1 4.62 1.92
@@ -51,449 +56,566 @@
           </svg>
         </a>
         <a href="https://www.linkedin.com/in/francoguanes/" target="_blank" rel="noopener noreferrer" aria-label="Ver perfil de LinkedIn" class="icon-link">
-          <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
+          <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true">
             <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
           </svg>
         </a>
       </div>
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primaryNav">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section id="home" class="hero">
-    <div class="container hero-content">
-      <p class="hero-greeting">Hola, soy</p>
-      <h1>Franco Guanes</h1>
-      <h2 class="hero-role">Analista Funcional <span class="dot">|</span> Desarrollador Backend</h2>
-      <p class="hero-text">
-        Más de 4 años en el sector fintech (Reba Compañía Financiera), donde pasé de soporte y
-        análisis funcional a desarrollo de microservicios Java / Spring Boot. Integré 3D Secure,
-        desarrollé flujos de identidad sobre sistemas distribuidos y trabajo con equipos de negocio,
-        QA y mobile. En 2026 promocioné 8 materias y estoy a una de recibirme de Analista Programador (UNAJ).
-      </p>
-      <div class="hero-buttons">
-        <a href="https://wa.me/5491156613138" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
-            <path d="M13.6 2.33A7.85 7.85 0 0 0 8.02 0C3.65 0 .09 3.56.09 7.94c0 1.4.37 2.76 1.06 3.96L0 16l4.2-1.1a7.9
-            7.9 0 0 0 3.8.97h.02c4.36 0 7.93-3.56 7.93-7.94 0-2.12-.83-4.11-2.35-5.6zM8.02 14.5a6.5 6.5 0 0 1-3.32-.91
-            l-.24-.14-2.47.65.66-2.42-.16-.25a6.5 6.5 0 0 1-1-3.49c0-3.6 2.94-6.53 6.55-6.53a6.5 6.5 0 0 1 4.62 1.92
-            6.47 6.47 0 0 1 1.91 4.61c0 3.6-2.94 6.56-6.55 6.56zm3.58-4.9c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1
-            -.13.19-.51.64-.62.77-.12.13-.23.14-.43.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.35-.12-.19-.01-.3.09-.4
-            .1-.1.22-.26.32-.39.1-.13.14-.22.21-.37.07-.15.03-.28-.03-.39-.07-.1-.62-1.5-.85-2.05-.15-.35-.31-.31-.43-.31
-            -.11 0-.24-.01-.37-.01-.13 0-.34.05-.52.24-.18.19-.68.67-.68 1.63 0 .96.7 1.89.8 2.02.1.13 1.36 2.08 3.3
-            2.83 1.94.75 1.94.5 2.29.47.35-.03 1.17-.48 1.34-.94.16-.46.16-.85.11-.94-.05-.09-.19-.14-.4-.24z"/>
-          </svg>
-          WhatsApp
-        </a>
-        <a href="#projects" class="btn btn-secondary">Ver proyectos</a>
-        <a href="https://github.com/GuanesFranco" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
-            0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
-            -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07
-            -1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6
-            0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65
-            3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-          </svg>
-          Ver GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/francoguanes/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
-            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
-          </svg>
-          LinkedIn
-        </a>
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Franco Guanes</h1>
+          <h2 class="hero-role">
+            Desarrollador Backend <span class="dot">|</span> Analista Funcional <span class="dot">|</span> AI Engineering
+          </h2>
+          <p class="hero-text">
+            Más de 3 años en el sector fintech (Reba Compañía Financiera), donde pasé de soporte y
+            análisis funcional a desarrollo de microservicios Java / Spring Boot. Integré 3D Secure,
+            desarrollé flujos de identidad sobre sistemas distribuidos y trabajo con equipos de negocio,
+            QA y mobile. Entre 2025 y 2026 me dediqué de lleno a la facultad: en 2026 promocioné 8
+            materias, quedé a una de recibirme de Analista Programador (UNAJ) y profundicé en
+            arquitectura backend (.NET / Java / Python), automatización e ingeniería de agentes con IA.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-brand">Ver proyectos</a>
+            <a href="https://wa.me/5491156613138" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M13.6 2.33A7.85 7.85 0 0 0 8.02 0C3.65 0 .09 3.56.09 7.94c0 1.4.37 2.76 1.06 3.96L0 16l4.2-1.1a7.9
+                7.9 0 0 0 3.8.97h.02c4.36 0 7.93-3.56 7.93-7.94 0-2.12-.83-4.11-2.35-5.6zM8.02 14.5a6.5 6.5 0 0 1-3.32-.91
+                l-.24-.14-2.47.65.66-2.42-.16-.25a6.5 6.5 0 0 1-1-3.49c0-3.6 2.94-6.53 6.55-6.53a6.5 6.5 0 0 1 4.62 1.92
+                6.47 6.47 0 0 1 1.91 4.61c0 3.6-2.94 6.56-6.55 6.56zm3.58-4.9c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1
+                -.13.19-.51.64-.62.77-.12.13-.23.14-.43.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.35-.12-.19-.01-.3.09-.4
+                .1-.1.22-.26.32-.39.1-.13.14-.22.21-.37.07-.15.03-.28-.03-.39-.07-.1-.62-1.5-.85-2.05-.15-.35-.31-.31-.43-.31
+                -.11 0-.24-.01-.37-.01-.13 0-.34.05-.52.24-.18.19-.68.67-.68 1.63 0 .96.7 1.89.8 2.02.1.13 1.36 2.08 3.3
+                2.83 1.94.75 1.94.5 2.29.47.35-.03 1.17-.48 1.34-.94.16-.46.16-.85.11-.94-.05-.09-.19-.14-.4-.24z"/>
+              </svg>
+              WhatsApp
+            </a>
+            <a href="https://github.com/GuanesFranco" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+                0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
+                -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07
+                -1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6
+                0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65
+                3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/francoguanes/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+          <p class="hero-availability">
+            <span class="status-dot" aria-hidden="true"></span>
+            Disponible para trabajo remoto o híbrido en AMBA (Buenos Aires)
+          </p>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">Sobre mí</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            Trabajo en la intersección entre el negocio y el código. Empecé en Reba Compañía Financiera
-            atendiendo clientes y entendiendo cómo funcionaban de verdad los productos —FCI, tarjetas,
-            transferencias, dólares—. Ese conocimiento me llevó al área de Ingeniería, primero como
-            analista funcional resolviendo incidentes productivos con logs, trazas y SQL, y después como
-            desarrollador backend en Java y Spring Boot.
-          </p>
-          <p>
-            Mi foco hoy son los microservicios y las APIs para productos financieros. Integré 3D Secure
-            (Prisma) en la autenticación de transacciones e-commerce, desarrollé el flujo completo de
-            naturalización de clientes extranjeros y trabajé en funcionalidades para Onboarding, Fraude,
-            Prevención de Lavado de Dinero y Operaciones.
-          </p>
-          <p>
-            Además de Java, trabajo con .NET: en ProTraining desarrollé el backend de una plataforma de
-            5 microservicios con PostgreSQL independiente por servicio, API Gateway, JWT y aislamiento
-            multi-tenant verificado con tests. En SubastaYa construí pujas en tiempo real con SignalR y
-            una billetera con retención de saldo tipo escrow.
-          </p>
-          <p>
-            Entre 2025 y 2026 me dediqué de lleno a la facultad: en 2026 promocioné 8 materias y
-            estoy a una (Física II) de recibirme de Analista Programador en la UNAJ. Después siguen
-            dos años más para Ingeniería Informática.
-          </p>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Sobre mí</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Trabajo en la intersección entre el negocio y el código. En <strong>Reba Compañía
+              Financiera</strong> pasé de entender los productos desde el soporte a sumarme a Ingeniería:
+              primero como analista funcional resolviendo incidentes en producción con logs y SQL, y
+              después como desarrollador backend en <strong>Java y Spring Boot</strong> (integrando 3D
+              Secure y flujos críticos de negocio).
+            </p>
+            <p>
+              Entre 2025 y 2026 me dediqué de lleno a <strong>Ingeniería Informática en la UNAJ</strong>:
+              en 2026 promocioné <strong>8 materias</strong> y quedé a una (Física II) de recibirme de
+              Analista Programador, trabajando en equipo sobre microservicios y sistemas en tiempo real
+              con <strong>.NET 8</strong> y <strong>Java</strong>.
+            </p>
+            <p>
+              Hoy combino esa base con <strong>Python, automatización e ingeniería de agentes con IA</strong>,
+              dejando en código fijo lo predecible y aplicando modelos donde realmente suman valor.
+            </p>
+          </div>
+          <aside class="about-card" aria-label="Datos de contacto y perfil">
+            <ul class="about-info">
+              <li>
+                <span class="info-label">Ubicación</span>
+                <span class="info-value">Berazategui, Buenos Aires (AMBA)</span>
+              </li>
+              <li>
+                <span class="info-label">Email</span>
+                <a class="info-value" href="mailto:francoguaness@gmail.com">francoguaness@gmail.com</a>
+              </li>
+              <li>
+                <span class="info-label">Teléfono</span>
+                <a class="info-value" href="https://wa.me/5491156613138" target="_blank" rel="noopener noreferrer">+54 11 5661-3138</a>
+              </li>
+              <li>
+                <span class="info-label">GitHub</span>
+                <a class="info-value" href="https://github.com/GuanesFranco" target="_blank" rel="noopener noreferrer">github.com/GuanesFranco</a>
+              </li>
+              <li>
+                <span class="info-label">LinkedIn</span>
+                <a class="info-value" href="https://www.linkedin.com/in/francoguanes/" target="_blank" rel="noopener noreferrer">in/francoguanes</a>
+              </li>
+              <li>
+                <span class="info-label">Idiomas</span>
+                <span class="info-value">Español (nativo) · Inglés (básico, en formación)</span>
+              </li>
+              <li>
+                <span class="info-label">Foco actual</span>
+                <span class="info-value">Backend (Java / .NET / Python), Análisis Funcional y AI Engineering</span>
+              </li>
+            </ul>
+          </aside>
         </div>
-        <ul class="about-info">
-          <li><strong>Ubicación:</strong> Berazategui, Buenos Aires (AMBA)</li>
-          <li><strong>Email:</strong> <a href="mailto:francoguaness@gmail.com">francoguaness@gmail.com</a></li>
-          <li><strong>Teléfono:</strong> <a href="https://wa.me/5491156613138" target="_blank" rel="noopener noreferrer">+54 11 5661-3138</a></li>
-          <li><strong>GitHub:</strong> <a href="https://github.com/GuanesFranco" target="_blank" rel="noopener noreferrer">github.com/GuanesFranco</a></li>
-          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/francoguanes/" target="_blank" rel="noopener noreferrer">in/francoguanes</a></li>
-          <li><strong>Idiomas:</strong> Español (nativo) · Inglés (básico, en formación)</li>
-          <li><strong>Disponibilidad:</strong> remoto o híbrido en AMBA</li>
-        </ul>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Experiencia Laboral</h2>
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Experiencia Laboral</h2>
 
-      <div class="timeline-item">
-        <div class="timeline-header">
-          <h3>Reba Compañía Financiera</h3>
-          <span class="timeline-date">Junio 2021 – Enero 2026</span>
-        </div>
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Reba Compañía Financiera</h3>
+            <span class="timeline-date">Junio 2021 – Enero 2025</span>
+          </div>
 
-        <h4 class="role-title">Analista Funcional &amp; Desarrollador Backend — Java / Spring Boot</h4>
-        <p class="role-meta">Área de Ingeniería · Buenos Aires, Argentina</p>
+          <h4 class="role-title">Analista Funcional &amp; Desarrollador Backend — Java / Spring Boot</h4>
+          <p class="role-meta">Área de Ingeniería · Buenos Aires, Argentina</p>
 
-        <h5 class="role-group">Desarrollo backend y full stack</h5>
-        <ul>
-          <li>Integración de <strong>3D Secure (Prisma)</strong> en la autenticación de transacciones
-            e-commerce: análisis de documentación, definición con equipos externos y desarrollo de las
-            integraciones con autenticación por token.</li>
-          <li>Flujo de <strong>naturalización de clientes extranjeros</strong> de punta a punta: dashboard
-            en React y API en Spring Boot que coordina la actualización de CUIT/DNI en múltiples sistemas,
-            con procesamiento asincrónico (<strong>@Async</strong> y jobs) para no bloquear el flujo principal.</li>
-          <li>Desarrollo full stack para la app principal y el backoffice (Spring Boot + React), y
-            microservicios de los convenios con Entrada Uno y Universidad Siglo XXI: ingesta de CSV,
-            servicios consumidos por el equipo Mobile y lógica de vigencia de beneficios.</li>
-          <li>Desarrollos para <strong>Onboarding, Fraude, Prevención de Lavado de Dinero y Operaciones</strong>,
-            automatizando tareas que antes se hacían a mano.</li>
-        </ul>
+          <div class="role-columns">
+            <div class="role-block">
+              <h5 class="role-group">Desarrollo backend y full stack</h5>
+              <ul>
+                <li>Integración de <strong>3D Secure (Prisma)</strong> en la autenticación de transacciones
+                  e-commerce: análisis de documentación, definición con equipos externos y desarrollo de las
+                  integraciones con autenticación por token.</li>
+                <li>Flujo de <strong>naturalización de clientes extranjeros</strong> de punta a punta: dashboard
+                  en React y API en Spring Boot que coordina la actualización de CUIT/DNI en múltiples sistemas,
+                  con procesamiento asincrónico (<strong>@Async</strong> y jobs) para no bloquear el flujo principal.</li>
+                <li>Desarrollo full stack para la app principal y el backoffice (Spring Boot + React), y
+                  microservicios de los convenios con Entrada Uno y Universidad Siglo XXI: ingesta de CSV,
+                  servicios consumidos por el equipo Mobile y lógica de vigencia de beneficios.</li>
+                <li>Desarrollos para <strong>Onboarding, Fraude, Prevención de Lavado de Dinero y Operaciones</strong>,
+                  automatizando tareas que antes se hacían a mano.</li>
+              </ul>
+            </div>
 
-        <h5 class="role-group">Análisis funcional y soporte productivo</h5>
-        <ul>
-          <li>Resolución de <strong>incidentes en tiempo real</strong> sobre FCI, dólares, tarjetas y
-            transferencias, identificando causa raíz mediante análisis de logs, trazas distribuidas y
-            consultas SQL complejas sobre bases productivas.</li>
-          <li>Documentación, priorización y seguimiento de casos críticos junto a Negocio y QA, sosteniendo
-            los <strong>SLAs</strong> de respuesta.</li>
-          <li>Ejecución de ajustes controlados en bases productivas bajo protocolos de cambio, y
-            colaboración en pruebas funcionales (<strong>UAT</strong>) y validación de fixes.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <div class="container">
-      <h2 class="section-title">Proyectos</h2>
-      <p class="section-subtitle">
-        Proyectos de la facultad donde puse en práctica arquitectura de microservicios, sistemas en
-        tiempo real y testing. Todo el código es público.
-      </p>
-
-      <div class="projects-grid">
-        <article class="project-card project-card--featured">
-          <div class="project-head">
-            <h3>ProTraining</h3>
-            <span class="project-badge">Destacado</span>
-          </div>
-          <p class="project-context">Plataforma de gestión de entrenamiento · Proyecto académico UNAJ</p>
-          <p class="project-desc">
-            Backend de 5 microservicios con base PostgreSQL independiente por servicio, detrás de un API
-            Gateway (YARP), con JWT, logging estructurado (Serilog + correlation ID) y resiliencia en las
-            llamadas HTTP (retry, timeout, circuit breaker). Aislamiento multi-tenant con filtro global a
-            nivel de DbContext y tests que bloquean el merge si una entidad nueva rompe el aislamiento.
-            Incluye un servidor MCP para exponer la biblioteca de ejercicios a clientes de IA y un
-            asistente con LLM local (Ollama) con fallback a Gemini.
-          </p>
-          <div class="tags project-tags">
-            <span>.NET 8</span>
-            <span>ASP.NET Core</span>
-            <span>PostgreSQL</span>
-            <span>YARP</span>
-            <span>JWT</span>
-            <span>Serilog</span>
-            <span>Docker</span>
-            <span>Multi-tenant</span>
-          </div>
-          <a class="project-link" href="https://github.com/ProTrainingUNAJ" target="_blank" rel="noopener noreferrer">
-            Ver repositorio en GitHub <span aria-hidden="true">→</span>
-          </a>
-        </article>
-
-        <article class="project-card project-card--wide">
-          <div class="project-head">
-            <h3>SubastaYa</h3>
-          </div>
-          <p class="project-context">Subastas en tiempo real con billetera virtual · Proyecto académico UNAJ</p>
-          <p class="project-desc">
-            Pujas en vivo por SignalR, retención de saldo tipo escrow, regla anti-sniping y liquidación
-            automática mediante un background worker. Siete pruebas de integración por HTTP, incluida una
-            de concurrencia: 15 pujas simultáneas sobre la misma subasta, exactamente una aceptada y el
-            resto rechazadas por conflicto de versión (409).
-          </p>
-          <div class="tags project-tags">
-            <span>.NET 8</span>
-            <span>SignalR</span>
-            <span>EF Core</span>
-            <span>SQL Server</span>
-            <span>React</span>
-            <span>Testing</span>
-          </div>
-          <a class="project-link" href="https://github.com/GuanesFranco/SubastaYa" target="_blank" rel="noopener noreferrer">
-            Ver repositorio en GitHub <span aria-hidden="true">→</span>
-          </a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-head">
-            <h3>TenisAhora</h3>
-          </div>
-          <p class="project-context">Gestión y reservas para clubes de tenis · Ingeniería de Software, UNAJ</p>
-          <p class="project-desc">
-            API con autenticación JWT y modelo de datos documentado (DER), frontend en JavaScript y
-            entorno completo levantado con Docker Compose. Trabajo en equipo con separación de capas y
-            validación de reglas de negocio sobre turnos y disponibilidad.
-          </p>
-          <div class="tags project-tags">
-            <span>C#</span>
-            <span>ASP.NET</span>
-            <span>JavaScript</span>
-            <span>Docker Compose</span>
-            <span>JWT</span>
-          </div>
-          <a class="project-link" href="https://github.com/GuanesFranco/TenisAhora" target="_blank" rel="noopener noreferrer">
-            Ver repositorio en GitHub <span aria-hidden="true">→</span>
-          </a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-head">
-            <h3>Gutti</h3>
-          </div>
-          <p class="project-context">Sistema de gestión de pedidos, stock y ventas · Proyecto académico UNAJ</p>
-          <p class="project-desc">
-            API REST en Java con Spring Boot y PostgreSQL, organizada en capas Controller / Service /
-            Repository, con panel de administración en React y modelado del dominio documentado con
-            diagramas UML.
-          </p>
-          <div class="tags project-tags">
-            <span>Java</span>
-            <span>Spring Boot</span>
-            <span>PostgreSQL</span>
-            <span>React</span>
-            <span>UML</span>
-          </div>
-          <a class="project-link" href="https://github.com/GuanesFranco/Gutti" target="_blank" rel="noopener noreferrer">
-            Ver repositorio en GitHub <span aria-hidden="true">→</span>
-          </a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Habilidades Técnicas</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h3>Lenguajes y Frameworks</h3>
-          <div class="tags">
-            <span>Java (8/17/21)</span><span>Spring Boot</span><span>Spring Data JPA</span>
-            <span>Hibernate</span><span>Maven</span><span>.NET 8</span><span>ASP.NET Core</span>
-            <span>Entity Framework Core</span><span>React</span><span>JavaScript</span>
-            <span>TypeScript</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3>Bases de Datos</h3>
-          <div class="tags">
-            <span>PostgreSQL</span><span>SQL Server</span><span>MySQL</span>
-            <span>MongoDB</span><span>Cassandra</span><span>H2</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3>Arquitectura</h3>
-          <div class="tags">
-            <span>Microservicios</span><span>APIs REST</span><span>JWT</span>
-            <span>SignalR</span><span>API Gateway (YARP)</span><span>Multi-tenant</span>
-            <span>Procesamiento asincrónico</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3>DevOps y Herramientas</h3>
-          <div class="tags">
-            <span>Git</span><span>GitLab</span><span>Bitbucket</span><span>Docker</span>
-            <span>Docker Compose</span><span>Jenkins</span><span>CI/CD</span>
-            <span>Google Cloud Platform</span><span>Jira</span><span>Confluence</span>
-            <span>Postman</span><span>Swagger</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3>Testing</h3>
-          <div class="tags">
-            <span>JUnit</span><span>Mockito</span><span>TestNG</span>
-            <span>Pruebas unitarias</span><span>Pruebas de integración</span><span>UAT</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3>Fintech e IA</h3>
-          <div class="tags">
-            <span>Bantotal (core bancario)</span><span>Prisma</span><span>3D Secure</span>
-            <span>n8n</span><span>Ollama</span><span>Integración de LLMs</span>
-            <span>Model Context Protocol</span>
+            <div class="role-block">
+              <h5 class="role-group">Análisis funcional y soporte productivo</h5>
+              <ul>
+                <li>Resolución de <strong>incidentes en tiempo real</strong> sobre FCI, dólares, tarjetas y
+                  transferencias, identificando causa raíz mediante análisis de logs, trazas distribuidas y
+                  consultas SQL complejas sobre bases productivas.</li>
+                <li>Documentación, priorización y seguimiento de casos críticos junto a Negocio y QA, sosteniendo
+                  los <strong>SLAs</strong> de respuesta.</li>
+                <li>Ejecución de ajustes controlados en bases productivas bajo protocolos de cambio, y
+                  colaboración en pruebas funcionales (<strong>UAT</strong>) y validación de fixes.</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EDUCATION -->
-  <section id="education" class="section">
-    <div class="container">
-      <h2 class="section-title">Educación</h2>
-      <div class="edu-grid">
-        <div class="edu-card">
-          <h3>Ingeniería Informática</h3>
-          <p>Universidad Nacional Arturo Jauretche (UNAJ)</p>
-          <p class="edu-detail">
-            Título intermedio <strong>Analista Programador</strong>: a una materia (Física II).
-            8 materias promocionadas en 2026.
-          </p>
-          <span class="timeline-date">2022 – en curso</span>
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Proyectos</h2>
+        <p class="section-subtitle">
+          Proyectos desarrollados en la UNAJ y desarrollos personales donde aplico arquitectura de
+          microservicios, sistemas en tiempo real, automatización e ingeniería de agentes con IA.
+        </p>
+
+        <!-- FLAGSHIP PROJECTS -->
+        <div class="featured-projects">
+          <article class="project-card project-card--featured">
+            <div class="featured-main">
+              <div class="project-head">
+                <h3>ProTraining</h3>
+                <span class="project-badge">Destacado · Equipo UNAJ</span>
+              </div>
+              <p class="project-context">Plataforma de planificación y seguimiento deportivo para preparadores físicos y atletas</p>
+              <p class="project-desc">
+                Plataforma desarrollada en equipo sobre 5 microservicios en <strong>.NET 8</strong> con base
+                <strong>PostgreSQL</strong> independiente por servicio, detrás de un API Gateway con
+                <strong>YARP</strong>, autenticación <strong>JWT</strong> y arquitectura <strong>multi-tenant</strong>
+                con filtro global a nivel de DbContext y tests que garantizan el aislamiento. Mi foco principal estuvo
+                en el <strong>microservicio Asistente (IA)</strong>.
+              </p>
+              <div class="tags project-tags">
+                <span>.NET 8</span>
+                <span>PostgreSQL</span>
+                <span>YARP</span>
+                <span>JWT</span>
+                <span>Multi-tenant</span>
+                <span>MCP</span>
+                <span>OpenAI / Gemini</span>
+                <span>Zero-PII</span>
+                <span>Docker</span>
+              </div>
+              <a class="project-link" href="https://github.com/ProTrainingUNAJ" target="_blank" rel="noopener noreferrer">
+                Ver organización en GitHub
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="featured-highlights" aria-label="Decisiones de arquitectura de ProTraining">
+              <p class="highlights-title">Microservicio Asistente (IA)</p>
+              <ul class="highlights-list">
+                <li><strong>Grounding con MCP:</strong> agente conectado por Model Context Protocol a la biblioteca oficial de ejercicios para generar borradores de rutinas y adaptar entrenamientos ante lesiones sin alucinaciones.</li>
+                <li><strong>Privacidad Zero-PII:</strong> diseñado desde el inicio para operar sin exponer datos personales sensibles al proveedor de modelos.</li>
+                <li><strong>Resiliencia en cadena:</strong> fallback escalonado <code>OpenAI → Gemini → motor de reglas fijas en C#</code> ante caídas de la nube.</li>
+                <li><strong>Alertas proactivas:</strong> worker nocturno que detecta señales de fatiga pre-partido y dispara avisos automáticos.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card project-card--featured project-card--ai">
+            <div class="featured-main">
+              <div class="project-head">
+                <h3>Asistente de Empleo con IA</h3>
+                <span class="project-badge project-badge--accent">Proyecto personal · Costo $0</span>
+              </div>
+              <p class="project-context">Pipeline automatizado de búsqueda laboral y generación de CVs ATS</p>
+              <p class="project-desc">
+                Diseñado con un principio claro: dejar en código determinístico todo lo predecible y aplicar
+                IA únicamente donde realmente aporta valor. Corre a diario de forma autónoma en
+                <strong>GitHub Actions</strong>, centraliza ofertas de múltiples portales, evalúa encaje real
+                y compila un CV a medida de una hoja en <strong>Typst</strong> sin inventar datos.
+              </p>
+              <div class="tags project-tags">
+                <span>Python</span>
+                <span>Gemini API</span>
+                <span>Pydantic</span>
+                <span>Typst</span>
+                <span>SQLite</span>
+                <span>Telegram</span>
+                <span>GitHub Actions</span>
+                <span>Human-in-the-Loop</span>
+              </div>
+              <a class="project-link" href="#contact">
+                Consultar arquitectura o demo
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="featured-highlights" aria-label="Arquitectura del Asistente de Empleo con IA">
+              <p class="highlights-title">Flujo del agente</p>
+              <ul class="highlights-list">
+                <li><strong>Ingesta y filtrado sin gastar tokens:</strong> levanta vacantes en paralelo (LinkedIn, EmpleosIT, Get on Board y ATS públicos), deduplica en SQLite y descarta roles fuera de perfil antes de invocar al modelo.</li>
+                <li><strong>Evaluación estructurada:</strong> Gemini API con esquemas estrictos en Pydantic y referencias salariales de Salancy para priorizar búsquedas relevantes.</li>
+                <li><strong>CV ATS en Typst validado:</strong> genera y compila un PDF de exactamente una hoja contrastado contra el perfil real para evitar datos inventados o desbordes de página.</li>
+                <li><strong>Human-in-the-Loop vía Telegram:</strong> envía el resumen y el CV listo al chat, manteniendo siempre el control humano sobre la decisión de postularse.</li>
+              </ul>
+            </div>
+          </article>
         </div>
-        <div class="edu-card">
-          <h3>Técnico en Programación Informática</h3>
-          <p>E.E.S.T N.º 4</p>
-          <p class="edu-detail">Formación técnica secundaria orientada a programación y sistemas.</p>
-          <span class="timeline-date">2013 – 2019</span>
+
+        <!-- ACADEMIC PROJECTS GRID -->
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-head">
+              <h3>SubastaYa</h3>
+            </div>
+            <p class="project-context">Subastas en tiempo real con billetera virtual · UNAJ</p>
+            <p class="project-desc">
+              Plataforma de subastas en vivo por SignalR / WebSockets con billetera virtual tipo escrow,
+              regla anti-sniping y liquidación automática mediante background workers. Incluye pruebas de
+              integración y concurrencia: 15 pujas simultáneas sobre la misma subasta, una aceptada y el
+              resto rechazadas por conflicto de versión (409).
+            </p>
+            <div class="tags project-tags">
+              <span>.NET 8</span>
+              <span>SignalR / WebSockets</span>
+              <span>React</span>
+              <span>PostgreSQL</span>
+              <span>Background Workers</span>
+              <span>Testing</span>
+            </div>
+            <a class="project-link" href="https://github.com/GuanesFranco/SubastaYa" target="_blank" rel="noopener noreferrer">
+              Ver repositorio en GitHub
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3>TenisAhora</h3>
+            </div>
+            <p class="project-context">Turnos y reservas para clubes deportivos · UNAJ</p>
+            <p class="project-desc">
+              Sistema de gestión de turnos y reservas con foco en el modelado relacional (DER), API en C#
+              con autenticación JWT, entorno completo en Docker y un panel simple de autogestión en
+              JavaScript para ordenar disponibilidad y reglas de negocio.
+            </p>
+            <div class="tags project-tags">
+              <span>C#</span>
+              <span>ASP.NET</span>
+              <span>JavaScript</span>
+              <span>Docker</span>
+              <span>JWT</span>
+              <span>DER</span>
+            </div>
+            <a class="project-link" href="https://github.com/GuanesFranco/TenisAhora" target="_blank" rel="noopener noreferrer">
+              Ver repositorio en GitHub
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3>Gutti</h3>
+            </div>
+            <p class="project-context">Pedidos, stock y ventas para comercios · UNAJ</p>
+            <p class="project-desc">
+              Sistema desarrollado en equipo bajo Scrum con alcance acotado para resolver un problema
+              concreto: ordenar los pedidos de mostrador/delivery y la recaudación diaria de un comercio.
+              Construido en Java, Spring Boot, JPA/Hibernate y PostgreSQL, con diagramas UML, pruebas
+              unitarias y panel en React.
+            </p>
+            <div class="tags project-tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>JPA / Hibernate</span>
+              <span>PostgreSQL</span>
+              <span>Scrum</span>
+              <span>UML</span>
+              <span>Pruebas unitarias</span>
+            </div>
+            <a class="project-link" href="https://github.com/GuanesFranco/Gutti" target="_blank" rel="noopener noreferrer">
+              Ver repositorio en GitHub
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+              </svg>
+            </a>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- COURSES -->
-  <section id="courses" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Cursos y Certificaciones</h2>
-      <div class="courses-grid">
-        <div class="course-card">
-          <h3>n8n</h3>
-          <p>Automatización de flujos de trabajo y workflows con n8n.</p>
-          <span class="course-platform">Udemy</span>
-        </div>
-        <div class="course-card">
-          <h3>Advanced Java Programming</h3>
-          <p>Programación avanzada en Java.</p>
-          <span class="course-platform">LinkedIn Learning</span>
-        </div>
-        <div class="course-card">
-          <h3>Top Features Java 21</h3>
-          <p>Principales novedades y características de Java 21.</p>
-          <span class="course-platform">LinkedIn Learning</span>
-        </div>
-        <div class="course-card">
-          <h3>Domina Java: Test Unitarios</h3>
-          <p>Testing unitario en Java con JUnit y buenas prácticas.</p>
-          <span class="course-platform">LinkedIn Learning</span>
-        </div>
-        <div class="course-card">
-          <h3>Learning Java 17</h3>
-          <p>Fundamentos y actualización al lenguaje Java 17.</p>
-          <span class="course-platform">LinkedIn Learning</span>
-        </div>
-        <div class="course-card">
-          <h3>React</h3>
-          <p>Desarrollo de interfaces de usuario con React.</p>
-          <span class="course-platform">Udemy</span>
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Habilidades Técnicas</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Lenguajes y Frameworks</h3>
+            <div class="tags">
+              <span>Java (8/17/21)</span><span>Spring Boot</span><span>JPA / Hibernate</span>
+              <span>Maven</span><span>.NET 8</span><span>ASP.NET Core</span>
+              <span>Entity Framework Core</span><span>Python</span><span>Pydantic</span>
+              <span>React</span><span>JavaScript</span><span>TypeScript</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Bases de Datos</h3>
+            <div class="tags">
+              <span>PostgreSQL</span><span>SQLite</span><span>SQL Server</span>
+              <span>MySQL</span><span>MongoDB</span><span>Cassandra</span><span>H2</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Arquitectura</h3>
+            <div class="tags">
+              <span>Microservicios</span><span>APIs REST</span><span>JWT</span>
+              <span>SignalR / WebSockets</span><span>API Gateway (YARP)</span>
+              <span>Multi-tenant</span><span>Procesamiento asincrónico</span>
+              <span>Background Workers</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>IA y Automatización</h3>
+            <div class="tags">
+              <span>Model Context Protocol (MCP)</span><span>OpenAI API</span><span>Gemini API</span>
+              <span>Salidas estructuradas</span><span>Zero-PII</span><span>Human-in-the-Loop</span>
+              <span>n8n</span><span>Telegram Bots</span><span>Typst</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>DevOps y Herramientas</h3>
+            <div class="tags">
+              <span>Git</span><span>GitHub Actions</span><span>GitLab</span><span>Bitbucket</span>
+              <span>Docker</span><span>Docker Compose</span><span>Jenkins</span><span>CI/CD</span>
+              <span>Google Cloud Platform</span><span>Jira</span><span>Confluence</span>
+              <span>Postman</span><span>Swagger</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Testing y Fintech</h3>
+            <div class="tags">
+              <span>JUnit</span><span>Mockito</span><span>TestNG</span>
+              <span>Pruebas unitarias</span><span>Integración y concurrencia</span><span>UAT</span>
+              <span>Scrum</span><span>Bantotal</span><span>Prisma</span><span>3D Secure</span>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="certificates">
-        <h3 class="certificates-title">Certificados</h3>
-        <div class="certificates-grid">
-          <a href="images/certificados/certificado-1.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
-            <img src="images/certificados/certificado-1.jpg" alt="Certificado de curso" loading="lazy" />
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Educación</h2>
+        <div class="edu-grid">
+          <div class="edu-card">
+            <div class="edu-header">
+              <h3>Ingeniería Informática</h3>
+              <span class="timeline-date">2022 – en curso</span>
+            </div>
+            <p class="edu-institution">Universidad Nacional Arturo Jauretche (UNAJ)</p>
+            <p class="edu-detail">
+              Título intermedio <strong>Analista Programador</strong>: a una sola materia (Física II).
+              <strong>8 materias promocionadas en 2026</strong>, con fuerte foco en trabajo en equipo,
+              arquitectura de software y entregas integradoras.
+            </p>
+          </div>
+          <div class="edu-card">
+            <div class="edu-header">
+              <h3>Técnico en Programación Informática</h3>
+              <span class="timeline-date">2013 – 2019</span>
+            </div>
+            <p class="edu-institution">E.E.S.T N.º 4</p>
+            <p class="edu-detail">Formación técnica secundaria orientada a programación, bases de datos y sistemas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Cursos y Certificaciones</h2>
+        <div class="courses-grid">
+          <div class="course-card">
+            <h3>n8n</h3>
+            <p>Automatización de flujos de trabajo y workflows con n8n.</p>
+            <span class="course-platform">Udemy</span>
+          </div>
+          <div class="course-card">
+            <h3>Advanced Java Programming</h3>
+            <p>Programación avanzada en Java.</p>
+            <span class="course-platform">LinkedIn Learning</span>
+          </div>
+          <div class="course-card">
+            <h3>Top Features Java 21</h3>
+            <p>Principales novedades y características de Java 21.</p>
+            <span class="course-platform">LinkedIn Learning</span>
+          </div>
+          <div class="course-card">
+            <h3>Domina Java: Test Unitarios</h3>
+            <p>Testing unitario en Java con JUnit y buenas prácticas.</p>
+            <span class="course-platform">LinkedIn Learning</span>
+          </div>
+          <div class="course-card">
+            <h3>Learning Java 17</h3>
+            <p>Fundamentos y actualización al lenguaje Java 17.</p>
+            <span class="course-platform">LinkedIn Learning</span>
+          </div>
+          <div class="course-card">
+            <h3>React</h3>
+            <p>Desarrollo de interfaces de usuario con React.</p>
+            <span class="course-platform">Udemy</span>
+          </div>
+        </div>
+
+        <div class="certificates">
+          <h3 class="certificates-title">Certificados</h3>
+          <div class="certificates-grid">
+            <a href="images/certificados/certificado-1.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
+              <img src="images/certificados/certificado-1.jpg" alt="Certificado LinkedIn Learning — Java" loading="lazy" />
+            </a>
+            <a href="images/certificados/certificado-2.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
+              <img src="images/certificados/certificado-2.jpg" alt="Certificado LinkedIn Learning — Java" loading="lazy" />
+            </a>
+            <a href="images/certificados/certificado-3.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
+              <img src="images/certificados/certificado-3.jpg" alt="Certificado LinkedIn Learning — Java" loading="lazy" />
+            </a>
+            <a href="images/certificados/certificado-4.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
+              <img src="images/certificados/certificado-4.jpg" alt="Certificado LinkedIn Learning — Java" loading="lazy" />
+            </a>
+            <a href="images/certificados/udemy-n8n.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
+              <img src="images/certificados/udemy-n8n.jpg" alt="Certificado n8n — Udemy" loading="lazy" />
+            </a>
+            <a href="images/certificados/udemy-react.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
+              <img src="images/certificados/udemy-react.jpg" alt="Certificado React — Udemy" loading="lazy" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+        <p class="contact-text">
+          Disponible para posiciones de desarrollo backend (Java / .NET / Python), análisis funcional,
+          automatización o AI Engineering (remoto o híbrido en AMBA). Si querés intercambiar ideas,
+          revisar algún proyecto o conversar sobre una búsqueda, escribime.
+        </p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/5491156613138" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M13.6 2.33A7.85 7.85 0 0 0 8.02 0C3.65 0 .09 3.56.09 7.94c0 1.4.37 2.76 1.06 3.96L0 16l4.2-1.1a7.9
+              7.9 0 0 0 3.8.97h.02c4.36 0 7.93-3.56 7.93-7.94 0-2.12-.83-4.11-2.35-5.6zM8.02 14.5a6.5 6.5 0 0 1-3.32-.91
+              l-.24-.14-2.47.65.66-2.42-.16-.25a6.5 6.5 0 0 1-1-3.49c0-3.6 2.94-6.53 6.55-6.53a6.5 6.5 0 0 1 4.62 1.92
+              6.47 6.47 0 0 1 1.91 4.61c0 3.6-2.94 6.56-6.55 6.56zm3.58-4.9c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1
+              -.13.19-.51.64-.62.77-.12.13-.23.14-.43.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.35-.12-.19-.01-.3.09-.4
+              .1-.1.22-.26.32-.39.1-.13.14-.22.21-.37.07-.15.03-.28-.03-.39-.07-.1-.62-1.5-.85-2.05-.15-.35-.31-.31-.43-.31
+              -.11 0-.24-.01-.37-.01-.13 0-.34.05-.52.24-.18.19-.68.67-.68 1.63 0 .96.7 1.89.8 2.02.1.13 1.36 2.08 3.3
+              2.83 1.94.75 1.94.5 2.29.47.35-.03 1.17-.48 1.34-.94.16-.46.16-.85.11-.94-.05-.09-.19-.14-.4-.24z"/>
+            </svg>
+            WhatsApp
           </a>
-          <a href="images/certificados/certificado-2.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
-            <img src="images/certificados/certificado-2.jpg" alt="Certificado de curso" loading="lazy" />
+          <a href="mailto:francoguaness@gmail.com" class="btn btn-secondary">Enviar Email</a>
+          <a href="https://github.com/GuanesFranco" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+              0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
+              -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07
+              -1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6
+              0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65
+              3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+            </svg>
+            GitHub
           </a>
-          <a href="images/certificados/certificado-3.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
-            <img src="images/certificados/certificado-3.jpg" alt="Certificado de curso" loading="lazy" />
-          </a>
-          <a href="images/certificados/certificado-4.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
-            <img src="images/certificados/certificado-4.jpg" alt="Certificado de curso" loading="lazy" />
-          </a>
-          <a href="images/certificados/udemy-n8n.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
-            <img src="images/certificados/udemy-n8n.jpg" alt="Certificado n8n - Udemy" loading="lazy" />
-          </a>
-          <a href="images/certificados/udemy-react.jpg" target="_blank" rel="noopener noreferrer" class="certificate-card">
-            <img src="images/certificados/udemy-react.jpg" alt="Certificado React - Udemy" loading="lazy" />
+          <a href="https://www.linkedin.com/in/francoguanes/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+            </svg>
+            LinkedIn
           </a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="section contact-section">
-    <div class="container">
-      <h2 class="section-title">Contacto</h2>
-      <p class="contact-text">
-        Estoy disponible para posiciones de desarrollo backend o análisis funcional (remoto o híbrido
-        en AMBA). Si tenés un proyecto o una búsqueda abierta, escribime y te respondo.
-      </p>
-      <div class="hero-buttons">
-        <a href="https://wa.me/5491156613138" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
-            <path d="M13.6 2.33A7.85 7.85 0 0 0 8.02 0C3.65 0 .09 3.56.09 7.94c0 1.4.37 2.76 1.06 3.96L0 16l4.2-1.1a7.9
-            7.9 0 0 0 3.8.97h.02c4.36 0 7.93-3.56 7.93-7.94 0-2.12-.83-4.11-2.35-5.6zM8.02 14.5a6.5 6.5 0 0 1-3.32-.91
-            l-.24-.14-2.47.65.66-2.42-.16-.25a6.5 6.5 0 0 1-1-3.49c0-3.6 2.94-6.53 6.55-6.53a6.5 6.5 0 0 1 4.62 1.92
-            6.47 6.47 0 0 1 1.91 4.61c0 3.6-2.94 6.56-6.55 6.56zm3.58-4.9c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1
-            -.13.19-.51.64-.62.77-.12.13-.23.14-.43.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.35-.12-.19-.01-.3.09-.4
-            .1-.1.22-.26.32-.39.1-.13.14-.22.21-.37.07-.15.03-.28-.03-.39-.07-.1-.62-1.5-.85-2.05-.15-.35-.31-.31-.43-.31
-            -.11 0-.24-.01-.37-.01-.13 0-.34.05-.52.24-.18.19-.68.67-.68 1.63 0 .96.7 1.89.8 2.02.1.13 1.36 2.08 3.3
-            2.83 1.94.75 1.94.5 2.29.47.35-.03 1.17-.48 1.34-.94.16-.46.16-.85.11-.94-.05-.09-.19-.14-.4-.24z"/>
-          </svg>
-          WhatsApp
-        </a>
-        <a href="mailto:francoguaness@gmail.com" class="btn btn-secondary">Enviar Email</a>
-        <a href="https://github.com/GuanesFranco" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
-            0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
-            -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07
-            -1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6
-            0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65
-            3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-          </svg>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/francoguanes/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
-            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
-          </svg>
-          LinkedIn
-        </a>
-      </div>
-    </div>
-  </section>
+  </main>
 
   <footer class="footer">
     <div class="container footer-inner">
@@ -532,7 +654,7 @@
 
   <!-- BOTÓN FLOTANTE DE WHATSAPP -->
   <a href="https://wa.me/5491156613138" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chatear por WhatsApp">
-    <svg viewBox="0 0 16 16" width="28" height="28" fill="currentColor" aria-hidden="true">
+    <svg viewBox="0 0 16 16" width="26" height="26" fill="currentColor" aria-hidden="true">
       <path d="M13.6 2.33A7.85 7.85 0 0 0 8.02 0C3.65 0 .09 3.56.09 7.94c0 1.4.37 2.76 1.06 3.96L0 16l4.2-1.1a7.9
       7.9 0 0 0 3.8.97h.02c4.36 0 7.93-3.56 7.93-7.94 0-2.12-.83-4.11-2.35-5.6zM8.02 14.5a6.5 6.5 0 0 1-3.32-.91
       l-.24-.14-2.47.65.66-2.42-.16-.25a6.5 6.5 0 0 1-1-3.49c0-3.6 2.94-6.53 6.55-6.53a6.5 6.5 0 0 1 4.62 1.92

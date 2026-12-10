@@ -8,27 +8,28 @@ Sitio web portfolio personal, construido con HTML, CSS y JavaScript puro (sin fr
 
 | Sección | Contenido |
 |---|---|
-| Sobre mí | Perfil, recorrido en fintech, contacto y disponibilidad |
-| Experiencia | Reba Compañía Financiera (jun. 2021 – ene. 2026), dividida en desarrollo backend y análisis funcional |
-| Proyectos | ProTraining, SubastaYa, TenisAhora y Gutti, con stack y link al repositorio |
-| Habilidades | Lenguajes, bases de datos, arquitectura, DevOps, testing y fintech/IA |
+| Sobre mí | Perfil, recorrido en fintech, formación en UNAJ, foco en IA y contacto |
+| Experiencia | Reba Compañía Financiera (jun. 2021 – ene. 2025), dividida en desarrollo backend y análisis funcional |
+| Proyectos | ProTraining, Asistente de Empleo con IA, SubastaYa, TenisAhora y Gutti |
+| Habilidades | Lenguajes, bases de datos, arquitectura, IA y automatización, DevOps, testing y fintech |
 | Educación | Ingeniería Informática (UNAJ) y Técnico en Programación |
 | Cursos | Certificaciones con imágenes de los certificados |
 | Contacto | WhatsApp, email, GitHub y LinkedIn |
 
-## Proyectos enlazados
+## Proyectos destacados
 
-- **ProTraining** — 5 microservicios .NET 8 con PostgreSQL por servicio, YARP, JWT y multi-tenant → [ProTrainingUNAJ](https://github.com/ProTrainingUNAJ)
-- **SubastaYa** — subastas en tiempo real con SignalR, escrow y tests de concurrencia → [GuanesFranco/SubastaYa](https://github.com/GuanesFranco/SubastaYa)
-- **TenisAhora** — reservas para clubes de tenis, API JWT y Docker Compose → [GuanesFranco/TenisAhora](https://github.com/GuanesFranco/TenisAhora)
-- **Gutti** — gestión de pedidos y stock, Java + Spring Boot + PostgreSQL + React → [GuanesFranco/Gutti](https://github.com/GuanesFranco/Gutti)
+- **ProTraining** — 5 microservicios .NET 8 con PostgreSQL por servicio, YARP, JWT, multi-tenant y microservicio Asistente (IA) conectado por MCP, privacidad Zero-PII, fallback en cadena (OpenAI → Gemini → reglas en C#) y worker nocturno de fatiga → [ProTrainingUNAJ](https://github.com/ProTrainingUNAJ)
+- **Asistente de Empleo con IA** — pipeline diario en GitHub Actions a costo $0 con Python, SQLite, Gemini API + Pydantic, referencias salariales de Salancy, compilación de CV ATS en Typst y decisión Human-in-the-Loop vía Telegram
+- **SubastaYa** — subastas en tiempo real con .NET 8, SignalR/WebSockets, React y PostgreSQL, escrow, anti-sniping, background workers y tests de concurrencia → [GuanesFranco/SubastaYa](https://github.com/GuanesFranco/SubastaYa)
+- **TenisAhora** — gestión de turnos y reservas para clubes deportivos (C#, JavaScript, Docker y JWT), modelado relacional y panel de autogestión → [GuanesFranco/TenisAhora](https://github.com/GuanesFranco/TenisAhora)
+- **Gutti** — pedidos, stock y ventas en Java, Spring Boot, JPA/Hibernate y PostgreSQL bajo Scrum, con diagramas UML y pruebas unitarias → [GuanesFranco/Gutti](https://github.com/GuanesFranco/Gutti)
 
 ## Estructura
 
 ```
 ├── index.html      # Contenido y estructura del sitio
-├── style.css       # Estilos (incluye grilla de proyectos y responsive)
-├── script.js       # Menú móvil y año dinámico del footer
+├── style.css       # Estilos (incluye grilla de proyectos destacados y responsive)
+├── script.js       # Menú móvil, navegación activa y año dinámico del footer
 ├── images/         # Certificados
 └── README.md
 ```
@@ -42,8 +43,8 @@ Solo abrí `index.html` en el navegador (doble click), o usá una extensión com
 El sitio se publica desde la rama `main`, carpeta `/ (root)`.
 
 ```bash
-git add .
-git commit -m "feat: agregar sección de proyectos y actualizar contenido"
+git add index.html style.css script.js README.md
+git commit -m "feat: actualizar proyectos y mejorar diseño del portfolio"
 git push origin main
 ```
 
